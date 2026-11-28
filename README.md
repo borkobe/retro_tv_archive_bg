@@ -54,16 +54,16 @@
 ### Медии с ТВ програми (3)
 | Директория | Медия | Файлове | Записи |
 |---|---|---:|---:|
-| `dnes_bg` | Днес BG (`dnes.bg`) | 93 | 527,355 |
-| `dir_bg` | Дир BG (`dir.bg`) | 148 | 211,307 |
-| `dnevnik_bg` | Дневник BG (`dnevnik.bg`) | 77 | 33,616 |
+| `dnes_bg` | Днес (`dnes.bg`) | 93 | 527,355 |
+| `dir_bg` | Dir (`dir.bg`) | 148 | 211,307 |
+| `dnevnik_bg` | Дневник (`dnevnik.bg`) | 77 | 33,616 |
 
 ### Специализирани портали, агрегатори и ТВ оператори (6)
 | Директория | Портал / оператор | Файлове | Записи |
 |---|---|---:|---:|
-| `tvtv_bg` | TVTV BG | 71 | 870,108 |
-| `start_bg` | Старт BG | 56 | 176,530 |
-| `bazadanni` | ТВ Бази Данни COM (`bazadanni.com`) | 31 | 36,323 |
-| `tvguide` | TV Guide BG (`tvguide.bg`) | 83 | 25,182 |
-| `bulsat` | Булсатком (`bulsat.com`) | 50 | 10,496 |
-| `tv_programa_bg` | ТВ-Програма BG | 49 | 10,030 |
+| `tvtv_bg` | TVTV | 71 | 870,108 |
+| `start_bg` | start.bg | 56 | 176,530 |
+| `bazadanni` | ТВ Бази Данни (`bazadanni.com`) | 31 | 36,323 |
+| `tvguide` | TV Guide България (`tvguide.bg`) | 83 | 25,182 |
+| `bulsat` | Bulsatcom (`bulsat.com`) | 50 | 10,496 |
+| `tv_programa_bg` | ТВ-Програма | 49 | 10,030 |
