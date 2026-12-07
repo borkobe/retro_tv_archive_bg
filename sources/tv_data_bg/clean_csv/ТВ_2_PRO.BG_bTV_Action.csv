@@ -1,4 +1,827 @@
 ﻿Дата и час,Предаване,Наименование към датата,URL
+2008-12-17T07:00:00+02:00,Атина,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T08:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T09:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T10:00:00+02:00,Размяна на съпруги Великобритания,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T11:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T12:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T13:00:00+02:00,Атина,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T14:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T15:00:00+02:00,Пирамида,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T16:00:00+02:00,Размяна на съпруги Великобритания,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T17:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T18:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T19:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T19:30:00+02:00,Картаген,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T20:30:00+02:00,Жени,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T21:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T22:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-17T23:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-18T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-18T00:30:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-18T01:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-18T02:00:00+02:00,Картаген,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-18T03:00:00+02:00,Жени,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-18T04:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-18T05:00:00+02:00,Размяна на съпруги Великобритания,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2008-12-18T06:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20081217005221/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T07:00:00+02:00,Трансформърс,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T07:30:00+02:00,Инспектор Гаджет,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T08:00:00+02:00,Като дамите,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T09:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T10:00:00+02:00,Размяна на съпруги Великобритания,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T11:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T12:00:00+02:00,Времена и нрави,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T15:00:00+02:00,Истории с Патрашкова,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T16:00:00+02:00,Размяна на съпруги Великобритания,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T17:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T17:45:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T19:30:00+02:00,Над закона,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T21:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T22:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-23T23:00:00+02:00,Отровната Айви,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-24T00:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-24T01:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-24T02:00:00+02:00,Най-добрите илюзионисти на света - ТВ шоу,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-24T03:00:00+02:00,Poison Ivy,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-24T05:00:00+02:00,Размяна на съпруги Великобритания,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-24T06:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090122221621/http://info.data.bg:80/tv/programa/tv2/63
+2009-01-24T07:00:00+02:00,Ноа и Саския,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T08:00:00+02:00,Алфред Квак,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T08:30:00+02:00,Трансформърс,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T09:00:00+02:00,Ноа и Саския,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T10:00:00+02:00,Тангото на Джулия,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T12:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T13:00:00+02:00,Отвъд утрешния ден,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T14:00:00+02:00,Над закона,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T16:00:00+02:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T17:00:00+02:00,Конан,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T18:00:00+02:00,Атина,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T19:30:00+02:00,Убийци по рождение,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T21:30:00+02:00,Почасово заплащане,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T22:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-24T23:00:00+02:00,Законът на Мърфи,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-25T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-25T01:00:00+02:00,Конан,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-25T02:00:00+02:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-25T03:00:00+02:00,Убийци по рождение,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-25T04:30:00+02:00,Почасово заплащане,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-25T05:00:00+02:00,Атина,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-25T06:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090123192033/http://info.data.bg:80/tv/programa/tv2/63/2009-01-24
+2009-01-25T07:00:00+02:00,Ноа и Саския,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T08:00:00+02:00,Алфред Квак,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T08:30:00+02:00,Трансформърс,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T09:00:00+02:00,Времена и нрави,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T12:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T13:00:00+02:00,Отвъд утрешния ден,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T14:00:00+02:00,Кога ще ядем комедия,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T16:00:00+02:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T17:00:00+02:00,Конан,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T18:00:00+02:00,Истории с Патрашкова,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T19:30:00+02:00,Къдравата Сю,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T21:30:00+02:00,Почасово заплащане,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T22:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-25T23:00:00+02:00,Законът на Мърфи,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-26T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-26T01:00:00+02:00,Конан,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-26T02:00:00+02:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-26T03:00:00+02:00,Къдравата Сю,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-26T04:30:00+02:00,Почасово заплащане,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-26T05:00:00+02:00,Истории с Патрашкова,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-01-26T06:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090123192037/http://info.data.bg:80/tv/programa/tv2/63/2009-01-25
+2009-02-16T07:00:00+02:00,ДЕЦКОТО. Трансформърс,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T07:30:00+02:00,ДЕЦКОТО. Инспектор Гаджет,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T08:00:00+02:00,"Мислят си, че имат талант",ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T09:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T10:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T11:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T12:00:00+02:00,"Мислят си, че могат да танцуват, с2е21",ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T13:00:00+02:00,Голове и червило,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T14:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T15:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T16:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T17:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T17:50:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T19:30:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T21:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T22:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-16T23:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-17T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-17T00:30:00+02:00,Времена и нрави,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-17T03:15:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-17T04:00:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-17T06:30:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140840/http://info.data.bg:80/tv/programa/tv2/63/2009-02-16
+2009-02-17T07:00:00+02:00,ДЕЦКОТО. Трансформърс,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T07:30:00+02:00,"ДЕЦКОТО. Светът на дивите животни, анимация, еп1",ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T08:00:00+02:00,"Мислят си, че имат талант",ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T09:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T10:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T11:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T12:00:00+02:00,"Мислят си, че могат да танцуват, с2е22",ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T13:00:00+02:00,Голове и червило,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T14:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T15:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T16:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T17:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T17:50:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T19:30:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T20:45:00+02:00,Жени,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T21:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T22:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-17T23:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-18T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-18T00:30:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-18T01:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-18T02:00:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-18T03:15:00+02:00,Жени,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-18T04:00:00+02:00,Истории с Патрашкова,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-18T05:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-18T06:30:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140845/http://info.data.bg:80/tv/programa/tv2/63/2009-02-17
+2009-02-18T07:00:00+02:00,ДЕЦКОТО. Трансформърс,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T07:30:00+02:00,"ДЕЦКОТО. Светът на дивите животни, анимация, еп2",ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T08:00:00+02:00,"Мислят си, че имат талант",ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T09:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T10:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T11:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T12:00:00+02:00,"Мислят си, че могат да танцуват, с2е23",ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T13:00:00+02:00,Голове и червило,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T14:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T15:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T16:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T17:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T17:50:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T19:30:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T20:45:00+02:00,Жени,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T21:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T22:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-18T23:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-19T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-19T00:30:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-19T01:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-19T02:00:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-19T03:15:00+02:00,Жени,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-19T04:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-19T05:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-19T06:30:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140851/http://info.data.bg:80/tv/programa/tv2/63/2009-02-18
+2009-02-19T07:00:00+02:00,ДЕЦКОТО. Трансформърс,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T07:30:00+02:00,"ДЕЦКОТО. Светът на дивите животни, анимация, еп3",ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T08:00:00+02:00,"Мислят си, че имат талант",ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T09:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T10:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T11:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T12:00:00+02:00,"Мислят си, че могат да танцуват, с2е24",ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T13:00:00+02:00,Голове и червило,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T14:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T15:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T16:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T17:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T17:50:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T19:30:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T20:45:00+02:00,Жени,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T21:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T22:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-19T23:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-20T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-20T00:30:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-20T01:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-20T02:00:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-20T03:15:00+02:00,Жени,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-20T04:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-20T05:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-20T06:30:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090218140856/http://info.data.bg:80/tv/programa/tv2/63/2009-02-19
+2009-02-20T07:00:00+02:00,ДЕЦКОТО. Трансформърс,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T07:30:00+02:00,"ДЕЦКОТО. Светът на дивите животни, анимация, еп4",ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T08:00:00+02:00,"Мислят си, че имат талант",ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T09:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T10:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T11:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T12:00:00+02:00,Времена и нрави,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T15:00:00+02:00,Истории с Патрашкова,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T16:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T17:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T17:50:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T19:30:00+02:00,Терминатор,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T21:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T22:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-20T23:00:00+02:00,"О, Марбела!",ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-21T00:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-21T01:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-21T02:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-21T03:00:00+02:00,Терминатор 1,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-21T05:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-21T06:30:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090220131410/http://info.data.bg:80/tv/programa/tv2/63/2009-02-20
+2009-02-21T07:00:00+02:00,Ноа и Саския,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T07:30:00+02:00,Пирати,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T08:00:00+02:00,Алфред Квак,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T08:30:00+02:00,Трансформърс,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T09:00:00+02:00,Пирати,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T10:00:00+02:00,Тангото на Джулия,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T12:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T13:00:00+02:00,Отвъд утрешния ден,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T14:00:00+02:00,Терминатор,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T16:00:00+02:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T17:00:00+02:00,Конан,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T18:00:00+02:00,Метрополис,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T19:30:00+02:00,"Твоите, Моите и Нашите",ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T21:00:00+02:00,Завръщането,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T22:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-21T23:00:00+02:00,Законът на Мърфи,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-22T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-22T01:00:00+02:00,Конан,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-22T02:00:00+02:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-22T03:00:00+02:00,"YOURS, MINE & OURS",ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-22T05:00:00+02:00,Метрополис,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-22T06:30:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090220131419/http://info.data.bg:80/tv/programa/tv2/63/2009-02-21
+2009-02-22T07:00:00+02:00,Пирати,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T08:00:00+02:00,Алфред Квак,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T08:30:00+02:00,Трансформърс,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T09:00:00+02:00,Времена и нрави,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T12:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T13:00:00+02:00,Отвъд утрешния ден,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T14:00:00+02:00,"Твоите, Моите и Нашите",ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T16:00:00+02:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T17:00:00+02:00,Конан,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T18:00:00+02:00,Истории с Патрашкова,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T19:30:00+02:00,Професия Блондинка,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T21:30:00+02:00,Завръщането,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T22:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-22T23:00:00+02:00,Законът на Мърфи,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-23T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-23T01:00:00+02:00,Конан,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-23T02:00:00+02:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-23T03:00:00+02:00,Професия Блондинка,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-23T05:00:00+02:00,Истории с Патрашкова,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-23T06:30:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090220125135/http://info.data.bg:80/tv/programa/tv2/63/2009-02-22
+2009-02-23T07:00:00+02:00,ДЕЦКОТО. Трансформърс,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T07:30:00+02:00,"ДЕЦКОТО. Светът на дивите животни, анимация, еп5",ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T08:00:00+02:00,"Мислят си, че имат талант",ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T09:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T10:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T11:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T12:00:00+02:00,"Мислят си, че могат да танцуват, с2е25",ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T13:00:00+02:00,Голове и червило,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T14:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T15:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T16:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T17:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T17:50:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T19:30:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T20:45:00+02:00,Жени,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T21:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T22:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-23T23:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-24T00:00:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-24T00:30:00+02:00,Времена и нрави,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-24T03:15:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-24T04:00:00+02:00,Уичблейд,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-24T05:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-02-24T06:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090223160502/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T00:30:00+02:00,"Голяма любов – сериал, еп10",ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T01:30:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T02:30:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T03:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T04:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T05:00:00+02:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T06:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T07:00:00+02:00,Алфред Квак,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T07:30:00+02:00,Алфред Квак,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T08:00:00+02:00,Как се прави,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T08:30:00+02:00,Циганско сърце,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T09:20:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T10:10:00+02:00,Доня Барбара,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T11:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T12:00:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T13:00:00+02:00,Брегова охрана,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T14:00:00+02:00,В салона,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T15:00:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T16:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T17:00:00+02:00,"Циганско сърце, теленовела, еп19",ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T17:50:00+02:00,Доня Барбара,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T18:45:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T19:30:00+02:00,Американски дракони,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T21:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T22:00:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-27T23:00:00+02:00,"Добро ченге, лошо ченге",ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-28T00:30:00+02:00,Новините,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-28T01:00:00+02:00,Алпийско ски шоу,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-28T01:30:00+02:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-28T02:30:00+02:00,ОКНА,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-28T03:30:00+02:00,Размяна на съпруги,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-28T04:30:00+02:00,"Добро ченге, лошо ченге",ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-03-28T06:00:00+02:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090327002919/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T07:00:00+03:00,Инспектор Гаджет,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T07:30:00+03:00,Римски загадки,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T08:00:00+03:00,Циганско сърце,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T09:00:00+03:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T10:00:00+03:00,Доня Барбара,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T11:00:00+03:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T12:00:00+03:00,ОКНА,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T13:00:00+03:00,Малкият Буда,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T15:00:00+03:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T16:00:00+03:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T17:00:00+03:00,"Циганско сърце, теленовела, еп41",ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T17:50:00+03:00,Доня Барбара,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T18:45:00+03:00,Новините,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T19:30:00+03:00,Потъване – игрален филм,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T21:30:00+03:00,Новините,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T22:00:00+03:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-27T23:00:00+03:00,"Джерамая – сериал, еп15",ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-28T00:00:00+03:00,Новините,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-28T00:30:00+03:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-28T01:30:00+03:00,Вечерното шоу на Азис,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-28T02:30:00+03:00,ОКНА,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-28T03:30:00+03:00,Новините,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-28T04:00:00+03:00,"Джерамая – сериал, еп15",ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-28T05:00:00+03:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-04-28T06:00:00+03:00,Сълзи от любов,ТВ 2,https://web.archive.org/web/20090427094457/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T07:00:00+03:00,Оги и хлебарките,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T08:00:00+03:00,Ноа и Саския,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T09:00:00+03:00,Мисли смело,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T10:00:00+03:00,Американски мечти,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T11:00:00+03:00,Богати съпруги,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T12:00:00+03:00,В салона,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T13:00:00+03:00,Зад борда,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T15:00:00+03:00,КГБ,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T16:00:00+03:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T17:00:00+03:00,Биографии. историята на Хауърд Шулц,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T18:00:00+03:00,Лица от новините,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T18:45:00+03:00,Новините,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T19:30:00+03:00,Жега,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T21:30:00+03:00,Градски легенди,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-28T22:30:00+03:00,Боксьорката,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-29T00:30:00+03:00,Новините,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-29T01:30:00+03:00,Ловци на митове,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-29T02:30:00+03:00,Боксьорката,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-29T04:00:00+03:00,КГБ,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-29T05:00:00+03:00,Биографии. историята на Хауърд Шулц,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-06-29T06:00:00+03:00,В салона,ТВ 2,https://web.archive.org/web/20090628031706/http://info.data.bg:80/tv/programa/tv2/63
+2009-08-27T07:00:00+03:00,Новините с Яна Грудева и Георги Любенов,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T09:00:00+03:00,Циганско сърце,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T10:00:00+03:00,Докосване на ангел,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T11:00:00+03:00,Доня Барбара,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T12:00:00+03:00,Вечерното шоу на Азис,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T13:00:00+03:00,Окна,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T14:00:00+03:00,Клиентът,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T15:00:00+03:00,Докосване на ангел,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T16:00:00+03:00,Циганско сърце,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T17:00:00+03:00,Доня Барбара,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T17:50:00+03:00,Вечерното шоу на Азис,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T19:30:00+03:00,Полицейска академия,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T20:30:00+03:00,Клиентът,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T21:30:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-27T22:00:00+03:00,Фронтова линия,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-28T00:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-28T00:30:00+03:00,В салона,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-28T01:40:00+03:00,Вечерното шоу на Азис,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-28T02:30:00+03:00,Фронтова линия,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-28T04:30:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-28T05:00:00+03:00,Полицейска академия,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-08-28T06:00:00+03:00,Окна,PRO.BG,https://web.archive.org/web/20090827113833/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T07:00:00+03:00,Новините с Яна Грудева и Георги Любенов,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T09:00:00+03:00,Арт,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T10:00:00+03:00,Циганско сърце,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T11:00:00+03:00,Вечерното шоу на Азис,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T12:00:00+03:00,Размяна на съпруги BG,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T13:00:00+03:00,Менталист. Крадецът на мисли,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T14:00:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T15:00:00+03:00,Голямата празнота,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T17:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T17:30:00+03:00,Точно така със Светльо Витков,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T19:45:00+03:00,"УЕФА Лига Европа, Залцбург",PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T22:15:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T22:30:00+03:00,Вечерното шоу на Азис,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-22T23:30:00+03:00,Джерамая,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-23T00:15:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-23T01:00:00+03:00,Вечерното шоу на Азис,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-23T02:00:00+03:00,Арт,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-23T03:00:00+03:00,Джерамая,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-23T04:00:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-23T05:00:00+03:00,Циганско сърце,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-10-23T06:00:00+03:00,Точно така със Светльо Витков,PRO.BG,https://web.archive.org/web/20091022105846/http://info.data.bg:80/tv/programa/probg/63
+2009-12-19T07:00:00+02:00,"Мислят си, че могат да танцуват с3еп25",PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T08:00:00+02:00,Трансформърите,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T09:00:00+02:00,Лоис и Кларк с1 еп15,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T10:00:00+02:00,Американски мечти с2еп18,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T11:00:00+02:00,Орхидеи,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T13:00:00+02:00,Невидимия,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T15:00:00+02:00,Пирати,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T15:30:00+02:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T16:30:00+02:00,А група. Локо Сф,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T18:45:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T19:45:00+02:00,"От глупав по-глупав - комедия с Джим Кери, Джеф Даниелс",PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T21:30:00+02:00,Градски легенди,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-19T22:30:00+02:00,Отровната Айви. Ново прелъстяване,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-20T00:15:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-20T01:00:00+02:00,А група. Локо Сф,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-20T03:00:00+02:00,Отровната Айви. Ново прелъстяване,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-20T05:00:00+02:00,Лоис и Кларк,PRO.BG,https://web.archive.org/web/20091020120906/http://info.data.bg:80/tv/programa/probg/63/2009-12-19
+2009-12-20T07:00:00+02:00,"Мислят си, че могат да танцуват с3еп26",PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T08:00:00+02:00,Трансформърите,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T09:00:00+02:00,Лоис и Кларк с1 еп16,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T10:00:00+02:00,Американски мечти с2еп19,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T11:00:00+02:00,Огледала,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T13:00:00+02:00,"От глупав по-глупав - комедия с Джим Кери, Джеф Даниелс",PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T15:00:00+02:00,Биографии,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T16:00:00+02:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T17:00:00+02:00,Заедно за пръв път,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T18:45:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T19:45:00+02:00,А група. ЦСКА,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-20T22:15:00+02:00,Градски легенди,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-21T00:15:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-21T01:00:00+02:00,А група. ЦСКА,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-21T03:00:00+02:00,Градски легенди,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2009-12-21T05:00:00+02:00,Лоис и Кларк с1 еп16,PRO.BG,https://web.archive.org/web/20091020120912/http://info.data.bg:80/tv/programa/probg/63/2009-12-20
+2010-01-05T07:00:00+02:00,Новините с Яна Груева и Георги Любенов,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T09:00:00+02:00,Арт,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T10:00:00+02:00,Телестар,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T10:30:00+02:00,Точно така,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T12:00:00+02:00,Полицейска академия 5. Мисия Маями,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T13:30:00+02:00,Съседски войни,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T14:00:00+02:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T15:00:00+02:00,Вечната музика,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T17:00:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T17:30:00+02:00,Точно така,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T18:45:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T19:45:00+02:00,Размяна на съпруги BG,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T20:45:00+02:00,Мръсно синьо,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T21:45:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T22:15:00+02:00,Експериментът,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-05T23:15:00+02:00,Вечерното шоу на Азис,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-06T00:15:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-06T01:00:00+02:00,Арт,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-06T02:00:00+02:00,Вечерното шоу на Азис,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-06T03:00:00+02:00,Експериментът,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-06T04:00:00+02:00,Вечната музика,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-01-06T06:00:00+02:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100105065132/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T07:00:00+02:00,Кодово име. Съседските деца,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T08:00:00+02:00,Костенурките Нинджа,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T10:00:00+02:00,Два пъти в живота,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T11:00:00+02:00,Голяма любов,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T12:00:00+02:00,Американски мечти,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T13:00:00+02:00,Вечно лято,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T14:00:00+02:00,Войник,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T16:00:00+02:00,Биографии. Хоум Депо,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T17:00:00+02:00,"Аз, Шпионинът",PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T18:45:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T19:45:00+02:00,Достатъчно,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T21:45:00+02:00,Секс игри,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-06T23:45:00+02:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-07T00:15:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-07T01:00:00+02:00,"Аз, Шпионинът",PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-07T03:00:00+02:00,Секс игри,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-07T05:00:00+02:00,Два пъти в живота,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-07T06:00:00+02:00,Американски мечти,PRO.BG,https://web.archive.org/web/20100206021206/http://info.data.bg:80/tv/programa/probg/63/1
+2010-02-21T07:00:00+02:00,Кодово име. Съседските деца,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T08:00:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T10:00:00+02:00,Два пъти в живота,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T11:00:00+02:00,Голяма любов,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T12:00:00+02:00,Американски мечти,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T13:00:00+02:00,Вечно лято,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T14:00:00+02:00,Левакът,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T16:00:00+02:00,Биографии. Чарлз Дау и Едуард Джоунс,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T17:00:00+02:00,Колекцията на Роземунде Пилхер. Четири сезона.Пролет,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T18:45:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T19:45:00+02:00,Двойно убийство,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-21T21:30:00+02:00,Магнолия,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-22T00:15:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-22T01:00:00+02:00,Колекцията на Роземунде Пилхер. Четири сезена.Пролет,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-22T02:30:00+02:00,Магнолия,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-22T05:00:00+02:00,Два пъти в живота,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-02-22T06:00:00+02:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100221183641/http://info.data.bg:80/tv/programa/probg/63
+2010-03-10T07:00:00+02:00,Новините с Яна Грудева и Георги Любенов,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T10:00:00+02:00,Арт,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T11:00:00+02:00,Снайперисти,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T12:00:00+02:00,Законът на улицата,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T13:00:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T13:30:00+02:00,Телестар,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T14:00:00+02:00,Градски брокери,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T15:00:00+02:00,Безопасен ум,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T16:30:00+02:00,Шуро семейство,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T17:00:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T17:30:00+02:00,Точно така,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T18:45:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T19:45:00+02:00,Снайперисти,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T20:30:00+02:00,Законът на улицата,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T21:30:00+02:00,"УЕФА Шампионска Лига, осмина финал, Манчестър Юнайтед",PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-10T23:45:00+02:00,Обзор на кръга,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-11T00:30:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-11T01:00:00+02:00,Арт,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-11T02:00:00+02:00,"УЕФА Шампионска Лига, осмина финал, Манчестър Юнайтед",PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-11T04:30:00+02:00,Обзор на кръга,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-11T05:00:00+02:00,Градски брокери,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-11T06:00:00+02:00,Точно така,PRO.BG,https://web.archive.org/web/20100310004004/http://info.data.bg:80/tv/programa/probg/63/1
+2010-03-26T07:00:00+02:00,Новините с Яна Грудева и Георги Любенов,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T10:00:00+02:00,Арт,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T11:00:00+02:00,Кенгурото Джак,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T13:00:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T13:30:00+02:00,Телестар,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T14:00:00+02:00,Съседски войни,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T15:00:00+02:00,Мръсна работа,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T16:30:00+02:00,Правилата на играта,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T17:00:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T17:30:00+02:00,Точно така,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T18:45:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T19:45:00+02:00,Небеса в пламъци,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T21:30:00+02:00,Над закона,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-26T23:15:00+02:00,Интервю с убиец,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T00:15:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T01:00:00+02:00,Съседски войни,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T02:00:00+02:00,Мръсна работа,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T04:00:00+02:00,Над закона,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T06:00:00+02:00,Точно така,PRO.BG,https://web.archive.org/web/20100326123430/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T07:00:00+02:00,"Кодово име. Съседските деца с3 еп4,5",PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T08:00:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T10:00:00+02:00,Стилисти еп 3,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T11:00:00+02:00,Докосване на ангел с1 еп9,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T12:00:00+02:00,Биографии,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T13:00:00+02:00,Вечно лято с2 еп8,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T14:00:00+02:00,Тайните досиета на КГБ,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T15:00:00+02:00,Небеса в пламъци,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T17:00:00+02:00,Танци при пълна Луна,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T18:45:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T19:30:00+02:00,А група. Левски,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T21:30:00+02:00,Осем милиметра,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-27T23:45:00+02:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-28T00:15:00+02:00,Новините,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-28T01:00:00+02:00,А група. Левски,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-28T03:00:00+02:00,Танци при пълна Луна,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-28T05:00:00+03:00,Стилисти,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-03-28T06:00:00+03:00,Биографии,PRO.BG,https://web.archive.org/web/20100327164215/http://info.data.bg:80/tv/programa/probg/63
+2010-04-10T07:00:00+03:00,Малките титани,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T08:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T10:00:00+03:00,Стилисти,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T11:00:00+03:00,Запазено за мъже,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T12:00:00+03:00,Размяна на съпруги,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T13:00:00+03:00,Вечно лято,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T14:00:00+03:00,Тайните досиета на КГБ,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T15:00:00+03:00,А група. Сливен,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T17:00:00+03:00,Пръстенът на Нибелунгите 1,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T19:45:00+03:00,Размяна на съпруги,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T20:45:00+03:00,Женско братство,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-10T22:45:00+03:00,Вълк,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-11T00:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-11T01:30:00+03:00,А група. Сливен,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-11T03:30:00+03:00,Вълк,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-11T05:00:00+03:00,Запазено за мъже,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-11T06:00:00+03:00,Тайните досиета на КГБ,PRO.BG,https://web.archive.org/web/20100410201851/http://info.data.bg:80/tv/programa/probg/63/1
+2010-04-29T07:00:00+03:00,Новините с Яна Грудева и Георги Любенов,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T10:00:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T11:00:00+03:00,Парична клопка,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T12:00:00+03:00,Законът на улицата,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T13:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T13:30:00+03:00,Телестар,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T14:00:00+03:00,Правилата на играта,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T14:30:00+03:00,Имението Хауърдс Енд,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T17:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T17:30:00+03:00,Точно така,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T19:45:00+03:00,Наполовина мъртъв,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T21:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T22:15:00+03:00,Светкавицата,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-29T23:15:00+03:00,Единадесетият час,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-30T00:15:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-30T01:00:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-30T02:00:00+03:00,Светкавицата,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-30T03:00:00+03:00,Единадесетият час,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-30T04:00:00+03:00,Имението Хауърдс Енд,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-04-30T06:00:00+03:00,Точно така,PRO.BG,https://web.archive.org/web/20100429013447/http://info.data.bg:80/tv/programa/probg/63
+2010-05-13T07:00:00+03:00,Новините с Яна Грудева и Георги Любенов,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T10:00:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T11:00:00+03:00,Парична клопка,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T12:00:00+03:00,Запазено за мъже,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T13:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T13:30:00+03:00,Телестар,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T14:00:00+03:00,"Най-доброто за теб - реалити,с1, еп3",PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T15:00:00+03:00,Тактическа атака,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T16:30:00+03:00,Съседски войни,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T17:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T17:30:00+03:00,Баровки,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T17:55:00+03:00,Привилегировани,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T19:45:00+03:00,Извън релси,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T21:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T22:15:00+03:00,Отряд за бързо реагиране 2,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-13T23:15:00+03:00,Единадесетият час,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-14T00:05:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-14T01:00:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-14T02:00:00+03:00,Отряд за бързо реагиране 2,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-14T03:00:00+03:00,Единадесетият час,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-14T04:00:00+03:00,Тактическа атака,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-05-14T06:00:00+03:00,Привилегировани,PRO.BG,https://web.archive.org/web/20100513053855/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T07:00:00+03:00,Кодово име. Съседските деца,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T08:00:00+03:00,Новините с Вяра Деянова и Денислав Борисов,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T10:00:00+03:00,Оушън Стар,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T11:00:00+03:00,Запазено за жени,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T12:00:00+03:00,Надхитри блондинките,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T13:30:00+03:00,Смъртоносен боец,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T14:00:00+03:00,Фатално ускорение,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T15:45:00+03:00,Съседски войни,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T17:00:00+03:00,Долината на прозрението,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T19:45:00+03:00,Мистър Дийдс,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T21:30:00+03:00,Още знам какво направи миналото лято,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-12T23:15:00+03:00,Джеси,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-13T00:05:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-13T01:00:00+03:00,Долината на прозрението,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-13T03:00:00+03:00,Още знам какво направи миналото лято,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-06-13T05:00:00+03:00,Запазено за жени,PRO.BG,https://web.archive.org/web/20100612052057/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T07:00:00+03:00,Костенурките нинджа,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T08:00:00+03:00,Брегова охрана,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T09:00:00+03:00,Законът на улицата,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T10:00:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T11:00:00+03:00,Ловци на духове 2,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T13:00:00+03:00,Проблеми с татко,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T13:30:00+03:00,Телестар,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T14:00:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T15:00:00+03:00,Светкавицата,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T15:50:00+03:00,Телестар,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T16:05:00+03:00,Полицейска академия,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T17:00:00+03:00,Жени,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T17:55:00+03:00,Конан,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T19:45:00+03:00,Синът на маската,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T21:30:00+03:00,Джеси,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T21:45:00+03:00,Брегова охрана,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T22:45:00+03:00,Код. Криминално,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-13T23:15:00+03:00,Законът на улицата,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-14T00:05:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-14T01:00:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-14T02:00:00+03:00,Жени,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-14T03:00:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-14T04:00:00+03:00,Полицейска академия,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-14T05:00:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-14T05:50:00+03:00,Проблеми с татко,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-14T06:10:00+03:00,Конан,PRO.BG,https://web.archive.org/web/20100713202337/http://info.data.bg:80/tv/programa/probg/63/1
+2010-07-25T07:00:00+03:00,Кодово име. Съседските деца,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T08:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T11:00:00+03:00,Запазено за мъже,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T12:00:00+03:00,Футболна майка,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T13:30:00+03:00,Феномен,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T14:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T15:00:00+03:00,Парична клопка,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T17:00:00+03:00,Зов за помощ,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T19:45:00+03:00,Бледият ездач,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T21:45:00+03:00,Отровната Айви 2,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-25T23:45:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-26T00:05:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-26T01:00:00+03:00,Запазено за мъже,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-26T02:00:00+03:00,Парична клопка,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-26T03:00:00+03:00,Феномен,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-26T04:00:00+03:00,Отровната Айви 2,PRO.BG,https://web.archive.org/web/20100729221440/http://info.data.bg:80/tv/programa/probg/63/2010-07-25/1
+2010-07-26T07:00:00+03:00,Костенурките нинджа,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T08:00:00+03:00,Зов за помощ,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T09:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T10:00:00+03:00,Антракт - най-доброто,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T11:00:00+03:00,Бледият ездач,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T13:00:00+03:00,Проблеми с татко,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T13:30:00+03:00,Телестар,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T14:00:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T15:00:00+03:00,Светкавицата,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T15:50:00+03:00,Телестар,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T16:05:00+03:00,Полицейска академия,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T17:00:00+03:00,Жени,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T17:55:00+03:00,Приключенията на Бриско Каунти,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T19:45:00+03:00,Мис таен агент 2. Въоръжена и прекрасна,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T21:45:00+03:00,Преродени души,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T22:45:00+03:00,Код. Криминално,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-26T23:15:00+03:00,В неизвестност,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-27T00:05:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-27T01:00:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-27T02:00:00+03:00,Код. Криминално,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-27T02:30:00+03:00,Жени,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-27T03:30:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-27T04:30:00+03:00,Полицейска академия,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-27T05:30:00+03:00,Проблеми с татко,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-27T06:00:00+03:00,Приключенията на Бриско Каунти,PRO.BG,https://web.archive.org/web/20100729221445/http://info.data.bg:80/tv/programa/probg/63/2010-07-26/1
+2010-07-30T07:00:00+03:00,Костенурките нинджа,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T08:00:00+03:00,Преродени души,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T09:00:00+03:00,В неизвестност,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T10:00:00+03:00,Антракт - най-доброто,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T11:00:00+03:00,Точка на топене,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T13:00:00+03:00,Проблеми с татко,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T13:30:00+03:00,Телестар,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T14:00:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T15:00:00+03:00,Светкавицата,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T15:50:00+03:00,Телестар,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T16:05:00+03:00,Полицейска академия,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T17:00:00+03:00,Жени,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T17:55:00+03:00,Приключенията на Бриско Каунти,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T18:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T19:45:00+03:00,Добро момче,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T21:30:00+03:00,Интервю с убиец,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T23:15:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-30T23:45:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-31T00:05:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-31T01:00:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-31T02:00:00+03:00,Интервю с убиец,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-31T04:00:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-31T05:00:00+03:00,Полицейска академия,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-31T05:50:00+03:00,Проблеми с татко,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-31T06:10:00+03:00,Приключенията на Бриско Каунти,PRO.BG,https://web.archive.org/web/20100731132943/http://info.data.bg:80/tv/programa/probg/63/2010-07-30/1
+2010-07-31T07:00:00+03:00,Кодово име. Съседските деца,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T08:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T11:00:00+03:00,Запазено за жени - най-доброто,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T12:00:00+03:00,Добро момче,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T13:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T15:00:00+03:00,Парична клопка,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T16:00:00+03:00,Двойно убийство,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T17:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T18:00:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T20:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T20:45:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-07-31T22:45:00+03:00,Блек Хоук,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-08-01T01:30:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-08-01T02:30:00+03:00,Запазено за жени,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-08-01T03:30:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-08-01T05:30:00+03:00,Парична клопка,PRO.BG,https://web.archive.org/web/20100731132709/http://info.data.bg:80/tv/programa/probg/63/2010-07-31/1
+2010-08-01T07:00:00+03:00,Кодово име. Съседските деца,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T08:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T11:00:00+03:00,Запазено за мъже - най-доброто,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T12:00:00+03:00,Двойно убийство,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T13:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T15:00:00+03:00,Парична клопка,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T16:00:00+03:00,Убийство в три действия,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T17:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T18:00:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T20:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T20:45:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-01T22:45:00+03:00,Отровната Айви,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-02T00:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-02T01:30:00+03:00,Запазено за мъже,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-02T02:30:00+03:00,Отровната Айви,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-02T04:00:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100731132714/http://info.data.bg:80/tv/programa/probg/63/2010-08-01/1
+2010-08-06T07:00:00+03:00,Костенурките Нинджа,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T08:00:00+03:00,Антракт - най-доброто,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T09:00:00+03:00,Жени,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T10:00:00+03:00,Приключенията на Бриско Каунти младши,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T11:00:00+03:00,Леден апокалипсис,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T12:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T13:00:00+03:00,Приятели,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T13:30:00+03:00,Телестар,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T14:00:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T15:00:00+03:00,Шака Зулу,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T16:00:00+03:00,Жени,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T17:00:00+03:00,Приключенията на Бриско Каунти младши,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T18:00:00+03:00,Стръмен път,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T19:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T20:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T21:00:00+03:00,"Добро момиче, лошо момиче",PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T23:00:00+03:00,Код. Криминално,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-06T23:30:00+03:00,В неизвестност,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-07T00:20:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-07T01:20:00+03:00,Антракт,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-07T02:10:00+03:00,"Добро момиче, лошо момиче",PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-07T04:00:00+03:00,Ловци на митове,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-07T05:00:00+03:00,В неизвестност,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-07T06:00:00+03:00,Шака Зулу,PRO.BG,https://web.archive.org/web/20100806010505/http://info.data.bg:80/tv/programa/probg/63/1
+2010-08-07T07:00:00+03:00,Кодово име,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T08:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T11:00:00+03:00,Запазено за жени - най-доброто,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T12:00:00+03:00,Стръмен път,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T13:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T15:00:00+03:00,Парична клопка,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T16:00:00+03:00,Измама,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T17:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T18:00:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T20:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T21:00:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-07T23:00:00+03:00,Соло,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-08T00:45:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-08T01:30:00+03:00,Запазено за жени,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-08T02:30:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-08T04:30:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100807133540/http://info.data.bg:80/tv/programa/probg/63/2010-08-07/1
+2010-08-08T07:00:00+03:00,Кодово име,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T08:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T11:00:00+03:00,Запазено за мъже - най-доброто,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T12:00:00+03:00,Измама,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T13:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T15:00:00+03:00,Парична клопка,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T16:00:00+03:00,Развален телефон,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T17:30:00+03:00,Зайнфелд,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T18:00:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T20:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T21:00:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-08T23:00:00+03:00,Синята бездна,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-09T00:50:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-09T01:30:00+03:00,Запазено за мъже,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-09T02:30:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
+2010-08-09T04:30:00+03:00,А група,PRO.BG,https://web.archive.org/web/20100807133545/http://info.data.bg:80/tv/programa/probg/63/2010-08-08/1
 2010-09-12T07:00:00+03:00,"Ед, Ед и Еди I еп.8,9",PRO.BG,https://web.archive.org/web/20100912162827/http://tv.data.bg:80/programa/probg/63
 2010-09-12T08:00:00+03:00,Новините,PRO.BG,https://web.archive.org/web/20100912162827/http://tv.data.bg:80/programa/probg/63
 2010-09-12T11:00:00+03:00,Запазено за мъже,PRO.BG,https://web.archive.org/web/20100912162827/http://tv.data.bg:80/programa/probg/63
