@@ -1,0 +1,23 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Temporary / backup artifacts
+*.tmp
+*.bak
+*.orig
+*.swp
+*~
+tv_archive/clean_csv_backups/
+
+# Generated web viewer JSON payloads (rebuild via tools scripts)
+web_viewer/data/*.json
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
